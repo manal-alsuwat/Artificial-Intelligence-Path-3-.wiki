@@ -57,19 +57,31 @@
 > `sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu 
 > $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'`
 
+![1](https://user-images.githubusercontent.com/62751811/84696638-ab2e7c80-af01-11ea-960f-0c661af72eec.jpg)
+
+
 في حالة طلب كلمة مرور ، استخدم كلمة المرور المقدمة لتسجيل الدخول
 
 قم بإعداد KEYS
 
 > `sudo apt-key adv --keyserver 'hkp://keyserver.ubuntu.com:80' --recv-key C1CF6E31E6BADE8868B172B4F42ED6FBAB17C654`
 
+![2](https://user-images.githubusercontent.com/62751811/84696868-019bbb00-af02-11ea-9eb2-c3a1d4bb7831.gif)
+
+
 قم بتحديث البرنامج بتحديث sudo. لا تخطي هذه الخطوة.
 
 > `sudo apt update`
 
+![3](https://user-images.githubusercontent.com/62751811/84696912-18daa880-af02-11ea-9a49-9949a1f92e56.gif)
+
+
 توفر ROS ثلاثة أنواع من التثبيت وفي هذه المدونة سنستخدم الإصدار الكامل حيث نحتاج إلى جميع ميزات ROS.
 
 > `sudo apt install ros-noetic-desktop-full`
+
+![4](https://user-images.githubusercontent.com/62751811/84696980-2e4fd280-af02-11ea-9709-4cf6377df1d1.png)
+
 
 نحتاج الآن إلى إعداد متغيرات البيئة ونحتاج إلى أوامر على النحو التالي.
 
