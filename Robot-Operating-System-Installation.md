@@ -37,6 +37,7 @@
 **_[ 📽️ يمكن اتباع الخطوات الموجوده في هذا الفيديو](https://www.youtube.com/watch?v=63_kPIQUPp8)_**
 </p>
 <h2 dir='rtl' align='right'>تنزيل Ubuntu:</h2>
+
 ![](https://specials-images.forbesimg.com/imageserve/5e5e029e44b78400068bdcef/960x0.jpg?cropX1=198&cropX2=1719&cropY1=110&cropY2=969)
 
 >   انقر لتحميل نظام  [Ubuntu 20.04 LTS](https://ubuntu.com/download/desktop)
