@@ -1,11 +1,17 @@
-## <h2 dir='rtl' align='right'>💡 ما هو (ROS) Robot Operating System؟</h2>
-![](https://razbotics.files.wordpress.com/2018/01/rosnetworking-680x365_c.png?w=680)<p dir='rtl' align='right'>
+<h2 dir='rtl' align='right'>💡 ما هو (ROS) Robot Operating System؟</h2>
+
+![](https://razbotics.files.wordpress.com/2018/01/rosnetworking-680x365_c.png?w=680)
+
+<p dir='rtl' align='right'>
 
 وفقًا لموقع ROS الإلكتروني ، "يعد نظام تشغيل الروبوت (ROS) إطارًا مرنًا لكتابة برامج الروبوت. إنها مجموعة من الأدوات والمكتبات والاتفاقيات التي تهدف إلى تبسيط مهمة إنشاء سلوك روبوت معقد وقوي عبر مجموعة واسعة من المنصات الروبوتية.
  نظام الـ  ROSوالمعروف بأنه نظام تشغيل الروبوتات في الوقت الحديث هو أشبه ببرنامج أو لغة برمجة متطورة يتم تشغيلها على كثير من البرامج والأنظمة والتطبيقات المتنوعة ، قبل أن تعرف ما هي مزايا وفكرة عمل نظام ROS ، فإنه من الضروري أن تعرف في البداية عن مصطلح Robotics Framework وهو عبارة عن مكتبات مختلفة تتواجد في كافة الروبوتات وتكون هي عبارة عن البناء الأساسي لهذا الروبوت، كما أنها تمنح الروبوت خاصية التحكم اليدوي أو الذاتي، ويتواجد Framework في كثير من أشكال الروبوتات مثل السيارة ذاتية القيادة والروبوتات التي يتم استخدامها في نقل البضائع وغير ذلك. ولكن بجانب كل ذلك فإن بناء الوظائف المختلفة لكل روبوت قد تستغرق المزيد من الوقت لذلك فإن الوظيفة الهامة لنظام ROS هو ترتيب المكتبات وتكوين وظائف الروبوتات بشكل سريع.
 </p>
 
-## <h2 dir='rtl' align='right'>📌 تثبيت Oracle Virtual Box:</h2>
+
+
+<h2 dir='rtl' align='right'>📌 تثبيت Oracle Virtual Box:</h2>
+
 <p dir='rtl' align='right'>سوف نستخدم كمبيوتر محمول يعمل بنظام Windows لإنشاء بيئة افتراضية لنظام Ubuntu ثم تثبيت ROS في بيئة Ubuntu.</p>
 <p dir='rtl' align='right'>
 
@@ -30,8 +36,7 @@
 
 **_[ 📽️ يمكن اتباع الخطوات الموجوده في هذا الفيديو](https://www.youtube.com/watch?v=63_kPIQUPp8)_**
 </p>
-
-## <h2 dir='rtl' align='right'>تنزيل Ubuntu:</h2>
+<h2 dir='rtl' align='right'>تنزيل Ubuntu:</h2>
 ![](https://specials-images.forbesimg.com/imageserve/5e5e029e44b78400068bdcef/960x0.jpg?cropX1=198&cropX2=1719&cropY1=110&cropY2=969)
 
 >   انقر لتحميل نظام  [Ubuntu 20.04 LTS](https://ubuntu.com/download/desktop)
@@ -42,7 +47,7 @@
 
 > أعد تشغيل إعداد Ubuntu وقم بتسجيل الدخول باستخدام كلمة المرور الخاصة بك
 
-## <h2 dir='rtl' align='right'>💻 تثبيت ROS عبر Ubuntu:</h2>
+<h2 dir='rtl' align='right'>💻 تثبيت ROS عبر Ubuntu:</h2>
 <p dir='rtl' align='right'>
 في هذا القسم ، سنقوم بتثبيت ROS على إصدار Ubuntu المثبت. يرجى التأكد من أن لديك خطة إنترنت غير محدودة أثناء المتابعة إلى الخطوة التالية.
 </p>
@@ -72,7 +77,9 @@
 > `echo "source /opt/ros/noetic/setup.bash" >> ~/.bashrc`
 
 > `source ~/.bashrc`
-## <h2 dir='rtl' align='right'>📚 المراجع</h2>
+
+ <h2 dir='rtl' align='right'>📚 المراجع</h2>
+
 [http://wiki.ros.org/noetic/Installation/Ubuntu](http://wiki.ros.org/noetic/Installation/Ubuntu)
 
 [أهم لغات البرمجة المنتظرة في المستقبل](https://madafa.sa/article/11/%D8%A3%D9%87%D9%85-%D9%84%D8%BA%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D8%B1%D9%85%D8%AC%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%B8%D8%B1%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84/?do=article&id=11&language=arabic)
