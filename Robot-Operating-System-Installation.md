@@ -32,7 +32,9 @@
 
  الصورة أدناه هي التثبيت الذي قمنا به لهذه المدونة. النقاط الحمراء هي المعايير الرئيسية التي تحدثنا عنها أعلاه.
 
-![](https://static.wixstatic.com/media/1956d7_4b8f20f65ec14f1e93fe652b8317ecaf~mv2.jpg/v1/fill/w_871,h_290,al_c,q_80,usm_0.66_1.00_0.01/1956d7_4b8f20f65ec14f1e93fe652b8317ecaf~mv2.webp)
+
+![5](https://user-images.githubusercontent.com/62751811/84706817-7d056880-af12-11ea-90b0-d0f2396479ec.jpg)
+
 
 
 **_[ 📽️ يمكن اتباع الخطوات الموجوده في هذا الفيديو](https://www.youtube.com/watch?v=63_kPIQUPp8)_**
